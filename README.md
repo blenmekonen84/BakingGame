@@ -1,4 +1,4 @@
-# 112 Cakery — Bakery Game
+#Cakery — Bakery Game
 
 A small baking game built with the CMU Graphics library (originally created in the CS Academy / CMU Graphics sandbox).
 
