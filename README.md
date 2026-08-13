@@ -22,45 +22,7 @@ A small baking game built with the CMU Graphics library (originally created in t
 
 ## Demo / video
 
-Add your gameplay video by placing the file in an `assets/` folder and then using the embed below.
-
-```html
-<video width="800" controls>
-  <source src="assets/gameplay-demo.mp4" type="video/mp4">
-  Your browser does not support the video tag.
-</video>
-```
-
-Example link format for a local video:
-
-```markdown
-[Gameplay demo](assets/gameplay-demo.mp4)
-```
-
-If you want to use a hosted video instead, use:
-
-```markdown
-[Gameplay demo](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
-```
-
-> Put your actual video file in `assets/` and replace `gameplay-demo.mp4` with the real filename.
-
-## Running locally
-1. Install Python 3.10+.
-2. Install the CMU Graphics package:
-
-```bash
-pip install cmu-graphics
-```
-
-3. Run the game:
-
-```bash
-python bakery.py
-```
-
-## GitHub Pages
-This project is a desktop Python app, so it does not run directly in GitHub Pages. The landing page in the `docs/` folder is only a static project page and instructions page.
+[Gameplay demo](assets/Video%20Project.mp4)
 
 ## Notes
 - The game relies on CMU-hosted audio/image assets referenced in the code.
