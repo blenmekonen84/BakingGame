@@ -2,11 +2,50 @@
 
 A small baking game built with the CMU Graphics library (originally created in the CS Academy / CMU Graphics sandbox).
 
-Features
-- Choose batter flavors, pour into pan, bake layers, add frosting and toppings, and serve customers.
-- Scoring and simple progression.
+## Features
+- Choose batter flavors, pour into a pan, and bake layers.
+- Add frosting and toppings before serving each customer.
+- Earn coins based on how closely the cake matches the recipe.
+- Includes music and character art from CMU-hosted asset URLs.
 
-Running locally
+## How to play
+1. Click the start button and read the recipe.
+2. Pick a batter flavor and pour it into the pan.
+3. Put the cake in the oven until the progress bar fills.
+4. Add the correct frosting and topping.
+5. Serve the cake and collect coins.
+
+## Controls
+- Mouse click: select ingredients, buttons, and screens
+- Click the oven and topping buttons to move between stages
+- Press `C` on the topping screen for a quick auto-match shortcut
+
+## Demo / video
+
+Add your gameplay video by placing the file in an `assets/` folder and then using the embed below.
+
+```html
+<video width="800" controls>
+  <source src="assets/gameplay-demo.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+```
+
+Example link format for a local video:
+
+```markdown
+[Gameplay demo](assets/gameplay-demo.mp4)
+```
+
+If you want to use a hosted video instead, use:
+
+```markdown
+[Gameplay demo](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
+```
+
+> Put your actual video file in `assets/` and replace `gameplay-demo.mp4` with the real filename.
+
+## Running locally
 1. Install Python 3.10+.
 2. Install the CMU Graphics package:
 
@@ -20,20 +59,9 @@ pip install cmu-graphics
 python bakery.py
 ```
 
-About GitHub Pages
-- GitHub Pages serves static sites (HTML/CSS/JS). This project is a Python app and cannot run directly on GitHub Pages.
-- I added a small static landing page in the `docs/` folder so you can publish a project page with instructions and a link to the repository files.
+## GitHub Pages
+This project is a desktop Python app, so it does not run directly in GitHub Pages. The landing page in the `docs/` folder is only a static project page and instructions page.
 
-To publish the landing page via GitHub Pages:
-1. On GitHub, go to the repository Settings → Pages.
-2. Under "Source", select the `main` branch and the `/docs` folder (or choose the `gh-pages` branch if you prefer).
-3. Save. GitHub will provide a site URL (e.g., `https://<your-username>.github.io/<repo-name>/`).
-
-If you want a runnable web demo, we can:
-- Convert the game to a browser-friendly JS version, or
-- Deploy a small VM/container that runs the Python app and exposes it over the web.
-
-Credits
-- Original code from CMU Graphics / CS Academy sandbox; images and audio referenced in the code are loaded from external CMU-hosted URLs.
-
-If you want, I can enable the Pages site by creating the `docs/` index and pushing (done below), and then guide you through the GitHub Settings step or check the published URL once Pages builds.
+## Notes
+- The game relies on CMU-hosted audio/image assets referenced in the code.
+- If you want a browser-playable version, the project would need to be rebuilt in HTML/JavaScript or wrapped in a web-compatible runtime.
